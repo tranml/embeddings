@@ -103,7 +103,7 @@ app.get("/search", async (c) => {
 
   const embedding = responseData.data[0].embedding;
 
-  console.log("search query's embedding:", embedding)
+  // console.log("search query's embedding:", embedding)
 
   const { data: documents, error } = await supabase.rpc("match_documents", {
     query_embedding: embedding,

@@ -85,3 +85,14 @@ Open Insomnia app (or Postman app, etc.)
 5/ Go check the result in `documents` table of Supabase database:
 [link to the vector database table `documents`](https://supabase.com/dashboard/project/rddsmfafvpgdasobsblo/editor/17813 "Click here!") by the44secrets@gmail.com
 > Row-Level Security on this table is disabled so I can access the table without any auth setup
+
+## Perform Semantic Search:
+1/ Open Insomnia app
+
+2/ METHOD: GET
+
+3/ URL: `http://localhost:5173/search?`
+
+4/ Params tab [3]: `query`, `threshold`, `count`
+
+5/ Send / Ctrl+Enter
