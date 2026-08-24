@@ -9,10 +9,6 @@ Using embeddings and vector database to search for vocabulary related to each ot
 ## How to use OpenAI Embedding Model:
 Read the docs: https://developers.openai.com/api/reference/resources/embeddings with [ChatGPT's support](https://chatgpt.com/c/6a894ddd-c140-83ec-a3f9-4c053c597ef2 "Load OpenAI Embeddings docs")
 
-##  Supabase info: 
-[link to the vector database table](https://supabase.com/dashboard/project/rddsmfafvpgdasobsblo/editor/17813 "Click here!") by the44secrets@gmail.com
-
-RSL disabled so I can access the table without any auth setup
 
 ## Hono:
 I setup Hono for APIs using [this guide](https://supabase.com/docs/guides/getting-started/quickstarts/hono "Use Supabase with Hono")
@@ -21,22 +17,23 @@ You can read [this docs](https://hono.dev/docs/) to get a gist of how simple Hon
 
 - Storing OpenAI embeddings in Postgres with pgvector [>](https://supabase.com/blog/openai-embeddings-postgres-vector?utm_source=youtube&utm_medium=social&utm_term=tips&utm_content=pG95GO0Kcxs "Guideline")
 
-## Insomina app ft. Singleton to understand how embedding search work
-I use this app to get access to this project's api
+## Use Insomina app to get an embedding from OpenAI API:
 1.Access the embedding model (POST method) using https://api.openai.com/v1/embeddings
 2.Create a new secret key for embeddings at https://platform.openai.com/api-keys
 3.in this project, I create an organization named "speakfcskool" => prject api key's name: "embeddings"
-        
-3.1.Auth  tab => Bearer Token => Token
-    where *Token* is the api key 
-3.2.Body tab => JSON:
+4.Open Insomnia app: 
+Method: POST
+Url: https://api.openai.com/v1/embeddings
+4.1.Auth  tab => Bearer Token => Token
+    where *Token* is the new secret (api) key generated in step 2
+4.2.Body tab => JSON:
 ```
     {
         "model": "text-embedding-ada-002",
         "input": <string>
     }
 ```
-4.Click "Send" or add credits at https://platform.openai.com/settings/organization/billing/
+4.Click "Send", otherwise add credits at https://platform.openai.com/settings/organization/billing/ then "Send".
 
 ## Store vector data to vector database with SingleStore Storage
 1.I follow [this video](https://www.youtube.com/watch?v=N4nX_rTwKx4 "
@@ -61,3 +58,30 @@ limit 5;
 ```
 
 # Wishlist
+
+# How to use this app x Insomnia app
+```
+npm run dev
+```
+
+## Add multiple `phrase + embedding` pairs to Supabase
+Open Insomnia app (or Postman app, etc.)
+
+1/ Method: `POST`
+
+2/ Url: `http://localhost:5173/new`
+
+3.1/ How to get the Body content above
+> copy object items in `./libs/1000.json` => https://obj2arr.vercel.app/ => the body content => copy the body content to the Body tab > JSON of Insomnia app
+
+3.2/ Body tab (example):
+```
+{
+  "phrases": ["blood","blue","board","body","book","born","borrow","both","box","boy"]
+}
+```
+4/ Send
+
+5/ Go check the result in `documents` table of Supabase database:
+[link to the vector database table `documents`](https://supabase.com/dashboard/project/rddsmfafvpgdasobsblo/editor/17813 "Click here!") by the44secrets@gmail.com
+> Row-Level Security on this table is disabled so I can access the table without any auth setup
