@@ -1,0 +1,1573 @@
+{
+  "a": {
+    "id": 1
+  },
+  "an": {},
+  "able": {},
+  "about": {},
+  "accidentally": {},
+  "above": {
+    "category": ["tpr"]
+  },
+  "absolute": {},
+  "abstract": {},
+  "accent": {},
+  "accept": {},
+  "access": {},
+  "account": {
+    "id": 11
+  },
+  "act": {},
+  "actually": {},
+  "add": {},
+  "adult": {},
+  "after": {},
+  "again": {},
+  "against": {},
+  "age": {},
+  "ago": {},
+  "air": {
+    "id": 21
+  },
+  "airport": {},
+  "all": {},
+  "alligator": {},
+  "almost": {},
+  "alone": {},
+  "along": {},
+  "already": {},
+  "alright": {},
+  "also": {},
+  "although": {},
+  "always": {},
+  "amaze": {},
+  "amazing": {},
+  "among": {},
+  "amount": {},
+  "amuse": {},
+  "angry": {},
+  "and": {},
+  "animal": {},
+  "another": {},
+  "answer": {},
+  "any": {},
+  "anymore": {},
+  "anything": {},
+  "apart": {},
+  "apartment": {},
+  "appear": {},
+  "apple": {},
+  "area": {},
+  "arm": {
+    "category": ["tpr"]
+  },
+  "around": {
+    "category": ["tpr"]
+  },
+  "art": {},
+  "article": {},
+  "artist": {},
+  "as": {},
+  "ask||asks||asked": {},
+  "asleep": {},
+  "assistant": {},
+  "assume": {},
+  "at": {},
+  "attack": {},
+  "attention": {},
+  "audience": {},
+  "aunt": {},
+  "author": {},
+  "authority": {},
+  "available": {},
+  "avoid": {},
+  "away": {},
+  "awful": {},
+  "baby": {
+    "id": 60
+  },
+  "bad": {},
+  "bag": {},
+  "ball": {
+    "category": ["tpr"]
+  },
+  "back": {},
+  "banana": {},
+  "bank": {},
+  "bar": {},
+  "basket": {},
+  "basketball": {},
+  "bathroom": {},
+  "beach": {},
+  "bear": {},
+  "beautiful": {},
+  "because": {},
+  "become": {
+    "id": 70
+  },
+  "bed": {},
+  "bedroom": {},
+  "been": {},
+  "before": {},
+  "begin": {},
+  "behavior": {},
+  "behind": {
+    "category": ["tpr"]
+  },
+  "believe": {},
+  "benefit": {},
+  "best": {},
+  "better": {
+    "id": 80
+  },
+  "between": {},
+  "beyond": {},
+  "big": {},
+  "bill": {},
+  "billion": {},
+  "bird": {},
+  "birthday": {},
+  "bit": {},
+  "black": {
+    "category": ["tpr"]
+  },
+  "block": {
+    "id": 90
+  },
+  "blood": {},
+  "blouse": {
+    "category": ["tpr"]
+  },
+  "blue": {
+    "category": ["tpr"]
+  },
+  "board": {},
+  "body": {},
+  "book": {
+    "category": ["tpr"]
+  },
+  "bookstore": {},
+  "boring": {},
+  "born": {},
+  "borrow": {},
+  "both": {},
+  "box": {},
+  "boy": {},
+  "brain": {},
+  "break||broke||breaks||have broken||has broken||broken": {
+    "category": ["tpr"]
+  },
+  "bring": {},
+  "brother": {},
+  "brown": {
+    "category": ["tpr"]
+  },
+  "burrito": {},
+  "budget": {},
+  "build": {},
+  "building": {},
+  "burn": {},
+  "busy": {},
+  "business": {},
+  "but": {},
+  "button": {},
+  "buy||bought||buys": {},
+  "buyer": {},
+  "by": {},
+  "before he made a decision": {},
+  "before making a decision": {},
+  "café": {
+    "id": 114
+  },
+  "call||called||calls||calling": {},
+  "calm": {},
+  "camel": {},
+  "camera": {},
+  "can": {},
+  "canoe": {},
+  "cancer": {},
+  "candidate": {},
+  "candle": {},
+  "capital": {},
+  "car": {},
+  "card": {},
+  "care": {},
+  "career": {},
+  "carry": {},
+  "case": {},
+  "cat": {},
+  "catch": {},
+  "cause": {},
+  "ceiling": {
+    "category": ["tpr"]
+  },
+  "center": {},
+  "century": {},
+  "certain": {},
+  "chair": {
+    "category": ["tpr"]
+  },
+  "challenge": {},
+  "chance": {},
+  "change": {},
+  "charge": {},
+  "cheap": {},
+  "check": {},
+  "chess": {},
+  "chicken": {},
+  "child": {},
+  "chocolate": {},
+  "choice": {},
+  "choose": {},
+  "citizen": {},
+  "city": {},
+  "claim": {},
+  "clap": {
+    "category": ["tpr"]
+  },
+  "class": {},
+  "classical": {},
+  "clean": {},
+  "clear": {},
+  "clearly": {},
+  "close": {
+    "category": ["tpr"]
+  },
+  "clothes||clothing": {
+    "category": ["tpr"]
+  },
+  "cloud": {},
+  "coach": {},
+  "coat": {},
+  "coffee": {},
+  "cold": {},
+  "collection": {},
+  "college": {},
+  "color": {},
+  "come||came||comes": {},
+  "commercial": {},
+  "common": {},
+  "community": {},
+  "company": {
+    "id": 163
+  },
+  "compare": {},
+  "competition": {
+    "phonetic": "kom-puh-TIH-shun"
+  },
+  "complain": {},
+  "computer": {},
+  "concern": {},
+  "concert": {},
+  "condition": {},
+  "conference": {},
+  "consider": {},
+  "consumer": {},
+  "contain": {},
+  "continue": {},
+  "cool": {},
+  "copy": {},
+  "correct": {},
+  "cost": {},
+  "could": {},
+  "country": {},
+  "count": {
+    "category": ["tpr"]
+  },
+  "couple": {},
+  "course": {},
+  "court": {},
+  "cover": {
+    "category": ["tpr"]
+  },
+  "crazy": {
+    "category": ["s2"]
+  },
+  "cream": {},
+  "create": {},
+  "crime": {},
+  "cry||cries||cried": {
+    "category": ["tpr"]
+  },
+  "cultural": {},
+  "culture": {},
+  "cup": {},
+  "current": {},
+  "customer": {},
+  "cut": {},
+  "can't talk||couldn't talk": {},
+  "can't believe it||couldn't believe it": {},
+  "can buy||could buy": {},
+  "call again||called again||calls again": {},
+  "dad": {},
+  "dance": {},
+  "dark": {
+    "id": 192
+  },
+  "data": {
+    "id": 193
+  },
+  "daughter": {
+    "id": 194
+  },
+  "day": {
+    "id": 195
+  },
+  "dead": {
+    "id": 196
+  },
+  "deal": {
+    "id": 197
+  },
+  "death": {
+    "id": 198
+  },
+  "debate": {
+    "id": 199
+  },
+  "decade": {
+    "id": 200
+  },
+  "decide||decided||decides": {},
+  "don't know what to do||didn't know what to do||doesn't know what to do": {},
+  "decide to take a trip||decided to take a trip||decides to take a trip": {},
+  "don't have enough money||didn't have enough money||doesn't have enough money": {},
+  "decision": {},
+  "deep": {},
+  "defense": {},
+  "degree": {},
+  "describe": {},
+  "design": {},
+  "despite": {},
+  "detail": {},
+  "determine": {},
+  "develop": {},
+  "development": {},
+  "die": {},
+  "difference": {},
+  "different": {},
+  "difficult": {},
+  "dinner": {},
+  "direction": {},
+  "director": {},
+  "dirty": {},
+  "discover": {},
+  "discuss": {},
+  "discussion": {},
+  "disease": {},
+  "disappointed": {},
+  "dizzy": {},
+  "do||does||did||have done|| has done||done": {},
+  "doctor": {},
+  "dog": {},
+  "dollar": {},
+  "door": {
+    "category": ["tpr"]
+  },
+  "down": {},
+  "downtown": {},
+  "duck": {},
+  "draw": {
+    "id": 230
+  },
+  "dream": {},
+  "drink": {
+    "category": ["tpr"]
+  },
+  "drive": {},
+  "drop": {},
+  "drug": {},
+  "during": {},
+  "dry": {},
+  "do you know if": {},
+  "each": {
+    "id": 238
+  },
+  "ear": {
+    "category": ["tpr"]
+  },
+  "early": {},
+  "east": {},
+  "easy": {
+    "id": 241
+  },
+  "eat||ate||have eaten||has eaten||eats": {
+    "category": ["tpr"]
+  },
+  "economic": {},
+  "economy": {},
+  "edge": {},
+  "education": {},
+  "effect": {},
+  "effort": {},
+  "eight": {},
+  "either": {},
+  "elephant||elephants": {},
+  "election": {
+    "id": 251
+  },
+  "else": {},
+  "embassy": {},
+  "employee": {},
+  "employer": {},
+  "end": {},
+  "energy": {},
+  "enjoy": {},
+  "enough": {},
+  "enter": {},
+  "entire": {
+    "id": 261
+  },
+  "environment": {},
+  "environmental": {},
+  "especially": {},
+  "establish": {},
+  "even": {},
+  "evening": {},
+  "event": {},
+  "ever": {},
+  "every": {},
+  "everybody": {
+    "id": 271
+  },
+  "everyone": {
+    "category": ["tpr"]
+  },
+  "everything": {},
+  "exotic": {},
+  "evidence": {},
+  "exactly": {},
+  "example": {},
+  "executive": {},
+  "exhaust": {},
+  "exist": {},
+  "exit": {},
+  "expect": {},
+  "experience": {
+    "id": 281
+  },
+  "expert": {},
+  "explain||explains||explained": {},
+  "extra": {},
+  "extraordinary": {},
+  "eye": {
+    "category": ["tpr"]
+  },
+  "face": {
+    "category": ["tpr"]
+  },
+  "fact": {},
+  "factor": {},
+  "fail": {},
+  "fall": {},
+  "family": {},
+  "famous": {},
+  "far": {
+    "id": 291
+  },
+  "fast": {
+    "category": ["tpr"]
+  },
+  "father": {},
+  "fear": {},
+  "favorite": {},
+  "feel": {},
+  "feeling": {},
+  "few": {},
+  "field": {},
+  "fight": {},
+  "fiancé": {},
+  "flag": {
+    "id": 301
+  },
+  "flat": {},
+  "fill": {},
+  "film": {},
+  "final": {},
+  "finally": {},
+  "financial": {},
+  "find||found||finds": {},
+  "fine": {},
+  "finger": {},
+  "finish": {},
+  "fire": {
+    "id": 311
+  },
+  "firework": {},
+  "first": {},
+  "fish": {},
+  "five||5": {},
+  "flight": {},
+  "floor": {
+    "category": ["tpr"]
+  },
+  "flower": {},
+  "fly": {},
+  "focus": {},
+  "follow": {},
+  "food": {},
+  "foot": {
+    "category": ["tpr"]
+  },
+  "football": {},
+  "for": {},
+  "force": {},
+  "foreign": {},
+  "forest": {},
+  "forget": {},
+  "form": {},
+  "former": {},
+  "fortunate": {
+    "id": 331
+  },
+  "forward": {},
+  "four": {},
+  "free": {},
+  "friend": {},
+  "fries": {},
+  "frog": {},
+  "from": {},
+  "front": {},
+  "fruit": {},
+  "frustrated": {},
+  "full": {},
+  "fund": {},
+  "future": {
+    "id": 341
+  },
+  "game": {
+    "id": 342
+  },
+  "garden": {},
+  "gas": {},
+  "gather": {},
+  "general": {},
+  "generation": {},
+  "get||gets||got||have gotten||has gotten": {},
+  "get up||gets up||got up": {
+    "category": ["tpr"]
+  },
+  "gift": {},
+  "girl": {},
+  "give||gave||gives||have given||has given": {},
+  "glad": {},
+  "glass": {},
+  "go||went||goes||have gone||has gone": {},
+  "goal": {},
+  "good": {},
+  "goodbye": {},
+  "goverment": {},
+  "gradfather": {},
+  "grandmother": {},
+  "grandparents": {},
+  "great": {},
+  "green": {
+    "category": ["tpr"]
+  },
+  "ground": {},
+  "group": {},
+  "grow": {
+    "id": 361
+  },
+  "growth": {},
+  "grumpy": {},
+  "guess": {},
+  "guest": {},
+  "gun": {},
+  "guy": {},
+  "go to||went to||goes to": {},
+  "get there||got there||gets there": {},
+  "get it||got it||gets it": {},
+  "get dirty||got dirty||gets dirty": {},
+  "hair": {
+    "category": ["tpr"]
+  },
+  "half": {},
+  "hamburger": {},
+  "hammer": {},
+  "hand": {
+    "category": ["tpr"]
+  },
+  "hang": {},
+  "happen||happens||happened": {},
+  "happy": {},
+  "hard": {},
+  "have||had||has": {},
+  "he": {},
+  "him": {},
+  "his": {},
+  "her": {},
+  "hello": {},
+  "head": {
+    "category": ["tpr"]
+  },
+  "health": {},
+  "hear": {},
+  "heart": {},
+  "heat": {},
+  "heavy": {},
+  "help": {},
+  "here": {},
+  "herself": {},
+  "high": {},
+  "himself": {},
+  "history": {},
+  "hit": {},
+  "hold": {},
+  "hole": {},
+  "holiday": {},
+  "home": {},
+  "hope": {},
+  "horse": {},
+  "hospital": {},
+  "hot": {},
+  "hotel": {},
+  "how": {},
+  "however": {},
+  "huge": {},
+  "human": {},
+  "hundred": {},
+  "hungry": {},
+  "hour": {},
+  "house": {
+    "category": ["tpr"]
+  },
+  "husband": {},
+  "her name is||her name was": {},
+  "his name is||his name was": {},
+  "have one option||had one option||has one option": {},
+  "ice": {},
+  "idea": {
+    "id": 408
+  },
+  "identify": {},
+  "if": {},
+  "immediately": {},
+  "image": {},
+  "imagine": {},
+  "impact": {},
+  "important": {},
+  "impress": {},
+  "impressive": {},
+  "impressed": {},
+  "improve": {},
+  "in": {},
+  "include": {},
+  "incredible": {},
+  "increase": {},
+  "indeed": {},
+  "indicate": {},
+  "individual": {},
+  "industry": {
+    "id": 421
+  },
+  "information": {},
+  "inside": {},
+  "instead": {},
+  "intelligence": {},
+  "interest": {},
+  "interesting": {},
+  "international": {},
+  "interview": {},
+  "into": {},
+  "investment": {
+    "id": 431
+  },
+  "involve": {},
+  "issue": {},
+  "island||islands": {},
+  "item": {},
+  "it||it's": {},
+  "its": {},
+  "itself": {},
+  "in front of": {
+    "category": ["tpr"]
+  },
+  "I am||I'm||I was": {},
+  "I want||I wanted": {},
+  "I go||I went": {},
+  "I say||I said": {},
+  "I give||I gave": {},
+  "I see||I saw": {},
+  "it cost||it costs": {},
+  "jacuzzi": {},
+  "jewellery": {},
+  "job": {},
+  "join": {},
+  "joke": {},
+  "juice": {},
+  "jump": {
+    "category": ["tpr"]
+  },
+  "just": {
+    "id": 442
+  },
+  "keep||kept||keeps": {
+    "id": 443
+  },
+  "key": {},
+  "kid": {},
+  "kill": {},
+  "kind": {},
+  "kitchen": {},
+  "knock||knocks||knocked": {},
+  "know||knew||knows": {},
+  "knowledge": {},
+  "lamp": {
+    "id": 451
+  },
+  "land": {},
+  "language": {},
+  "large": {},
+  "last": {},
+  "late": {},
+  "later": {},
+  "laugh": {
+    "category": ["tpr"]
+  },
+  "law": {},
+  "lawyer": {},
+  "lay": {
+    "id": 461
+  },
+  "lazy": {},
+  "lead": {},
+  "leader": {},
+  "learn": {},
+  "least": {},
+  "leave||left||leaves": {},
+  "left": {},
+  "leg": {
+    "category": ["tpr"]
+  },
+  "legal": {},
+  "less": {},
+  "lesson": {},
+  "let||let's": {},
+  "letter": {},
+  "library": {},
+  "level": {},
+  "lie": {},
+  "life": {},
+  "light": {},
+  "like||liked||likes": {},
+  "lion": {},
+  "likely": {},
+  "line": {},
+  "list": {
+    "id": 481
+  },
+  "listen||listen to": {
+    "category": ["tpr"]
+  },
+  "little": {},
+  "live||lived||lives||living": {},
+  "local": {},
+  "long": {},
+  "look||looked||looks||look at": {
+    "category": ["tpr"]
+  },
+  "lose": {},
+  "loss": {},
+  "lot||lots": {},
+  "lottery": {},
+  "love": {
+    "id": 491
+  },
+  "low": {},
+  "lower": {
+    "category": ["tpr"]
+  },
+  "like to go shopping||liked to go shopping||likes to go shopping": {},
+  "machine": {
+    "id": 493
+  },
+  "magazine": {
+    "category": ["tpr"]
+  },
+  "magic": {},
+  "main": {},
+  "maintain": {},
+  "major": {},
+  "majority": {},
+  "make||makes||made": {
+    "id": 500
+  },
+  "mall": {},
+  "man||men": {
+    "id": 501,
+    "category": ["tpr"]
+  },
+  "manage": {},
+  "management": {},
+  "manager": {},
+  "manner": {},
+  "many": {},
+  "market": {},
+  "math": {},
+  "me": {},
+  "mess": {},
+  "marriage": {},
+  "material": {},
+  "matter": {},
+  "may": {
+    "id": 511
+  },
+  "maybe": {},
+  "mean||means||meaning||meant": {},
+  "measure": {},
+  "media": {},
+  "medical": {},
+  "meet": {},
+  "meeting": {},
+  "member": {},
+  "memory": {},
+  "mention": {
+    "id": 521
+  },
+  "message": {},
+  "method": {},
+  "middle": {},
+  "might": {},
+  "milk": {
+    "category": ["tpr"]
+  },
+  "military": {},
+  "million": {},
+  "mind": {},
+  "minute": {},
+  "mom": {},
+  "miss": {
+    "id": 531
+  },
+  "mission": {},
+  "model": {},
+  "modern": {},
+  "moment": {},
+  "money": {},
+  "monkey": {},
+  "monster": {},
+  "month": {},
+  "more": {},
+  "morning": {},
+  "most": {
+    "id": 541
+  },
+  "mother": {},
+  "mouth": {
+    "category": ["tpr"]
+  },
+  "move": {
+    "category": ["tpr"]
+  },
+  "movement": {},
+  "movie": {},
+  "Mr": {},
+  "Mrs": {},
+  "much": {},
+  "music": {},
+  "must": {
+    "id": 551
+  },
+  "myself": {},
+  "make a decision||made a decision||makes a decision": {},
+  "makes him happy||makes her happy||made him happy||made her happy": {},
+  "nail": {
+    "id": 553
+  },
+  "name": {},
+  "nation": {},
+  "national": {},
+  "natural": {},
+  "nature": {},
+  "near": {},
+  "nearly": {},
+  "necessary": {
+    "id": 561
+  },
+  "need": {},
+  "network": {},
+  "never": {},
+  "new": {},
+  "news": {},
+  "newspaper": {},
+  "next||next to": {},
+  "nice": {},
+  "night": {},
+  "no": {
+    "id": 571
+  },
+  "nobody": {},
+  "none": {},
+  "nor": {},
+  "normal": {},
+  "normally": {},
+  "not": {},
+  "north": {},
+  "nose": {
+    "category": ["tpr"]
+  },
+  "note": {},
+  "nothing": {},
+  "notice": {},
+  "now": {},
+  "number": {
+    "id": 581
+  },
+  "obvious": {},
+  "ocean": {},
+  "occur": {
+    "id": 582
+  },
+  "of": {},
+  "off": {},
+  "offer": {},
+  "office": {},
+  "ok": {},
+  "official": {},
+  "often": {},
+  "oil": {},
+  "old": {},
+  "on||on top of": {
+    "category": ["tpr"]
+  },
+  "once||one time": {
+    "category": ["tpr"]
+  },
+  "one": {},
+  "only": {},
+  "onto": {},
+  "open": {
+    "category": ["tpr"]
+  },
+  "opportunity": {},
+  "opinion": {},
+  "option": {},
+  "or": {},
+  "orange": {
+    "category": ["tpr"]
+  },
+  "order": {},
+  "organization": {
+    "id": 601
+  },
+  "other": {},
+  "others": {},
+  "our": {},
+  "out": {},
+  "outside": {},
+  "over": {
+    "category": ["tpr"]
+  },
+  "owl": {},
+  "own": {},
+  "owner": {},
+  "page": {
+    "id": 610
+  },
+  "pain": {
+    "id": 611
+  },
+  "painting": {},
+  "paper": {},
+  "pair": {},
+  "pants": {},
+  "parent": {},
+  "park": {},
+  "parrot": {},
+  "part": {},
+  "participant": {},
+  "particular": {},
+  "partner": {},
+  "party": {},
+  "pass": {},
+  "patient": {},
+  "pattern": {},
+  "pay||paid||pays||paying": {},
+  "pencil": {
+    "category": ["tpr"]
+  },
+  "penguin": {},
+  "perfect": {},
+  "peace": {},
+  "people": {},
+  "per": {},
+  "perform": {},
+  "performance": {},
+  "perhaps": {},
+  "period": {},
+  "person": {
+    "id": 631
+  },
+  "personal": {},
+  "phone": {},
+  "physical": {},
+  "pick": {},
+  "picture": {},
+  "pink": {
+    "category": ["tpr"]
+  },
+  "pizza": {},
+  "piece": {},
+  "place": {},
+  "plan": {},
+  "plant": {},
+  "plane": {},
+  "play||played||plays": {},
+  "player": {},
+  "please": {},
+  "pleasure": {},
+  "point||point to||point at": {
+    "category": ["tpr"]
+  },
+  "pond": {},
+  "police": {},
+  "policy": {},
+  "political": {},
+  "politics": {},
+  "poor": {},
+  "popular": {},
+  "population": {},
+  "position": {},
+  "positive": {},
+  "possible": {},
+  "prefer": {},
+  "potential": {},
+  "power": {},
+  "practice": {},
+  "prepare": {},
+  "present": {},
+  "pressure": {},
+  "pretty": {},
+  "prevent": {},
+  "price": {
+    "id": 661
+  },
+  "private": {},
+  "probably": {},
+  "problem": {},
+  "process": {},
+  "produce": {},
+  "product": {},
+  "production": {},
+  "professional": {},
+  "professor": {},
+  "program": {
+    "id": 671
+  },
+  "project": {},
+  "promise": {},
+  "property": {},
+  "protect": {},
+  "prove": {},
+  "provide": {},
+  "public": {},
+  "pull": {},
+  "purple": {
+    "category": ["tpr"]
+  },
+  "purpose": {},
+  "push": {
+    "id": 681
+  },
+  "put": {},
+  "put on": {
+    "category": ["tpr"]
+  },
+  "put it||puts it": {},
+  "quality": {
+    "id": 683
+  },
+  "question": {},
+  "quickly": {
+    "category": ["tpr"]
+  },
+  "quiet": {},
+  "quite": {},
+  "quiz": {},
+  "race": {
+    "id": 688
+  },
+  "radio": {},
+  "raise": {
+    "category": ["tpr"]
+  },
+  "rather": {
+    "id": 691
+  },
+  "reach": {},
+  "read||reads": {},
+  "ready": {},
+  "real": {},
+  "reality": {},
+  "realize": {},
+  "really": {},
+  "refrigerator": {},
+  "reply||replies||replied": {},
+  "reason": {},
+  "receive": {},
+  "recent": {},
+  "recently": {},
+  "recognize": {},
+  "record": {},
+  "red": {
+    "category": ["tpr"]
+  },
+  "reduce": {},
+  "reflect": {},
+  "region": {},
+  "relate": {},
+  "relationship": {},
+  "religious": {
+    "id": 711
+  },
+  "remember": {},
+  "remove": {},
+  "report": {},
+  "represent": {},
+  "require": {},
+  "research": {},
+  "resource": {},
+  "respond": {},
+  "response": {},
+  "restaurant": {},
+  "responsibility": {
+    "id": 721
+  },
+  "rest": {},
+  "result": {},
+  "return": {},
+  "reveal": {},
+  "rich": {},
+  "right": {},
+  "ride": {},
+  "rise": {},
+  "risk": {},
+  "road": {},
+  "rock": {},
+  "romance": {},
+  "romantic": {},
+  "role": {},
+  "roof": {},
+  "room": {},
+  "rule": {},
+  "run": {},
+  "sad": {
+    "id": 738
+  },
+  "safe": {
+    "id": 739
+  },
+  "salt": {
+    "id": 740
+  },
+  "same": {},
+  "save": {},
+  "say||said||says": {},
+  "scream": {
+    "category": ["tpr"]
+  },
+  "scene": {},
+  "school": {},
+  "science": {},
+  "scientist": {},
+  "score": {},
+  "sea": {},
+  "season": {},
+  "seat": {},
+  "second": {},
+  "section": {},
+  "security": {},
+  "see||saw||sees||have seen||has seen": {},
+  "seek": {},
+  "seem": {},
+  "sell||sold||sells||have sold||has sold": {},
+  "sentence": {},
+  "seller": {},
+  "send": {},
+  "sense": {},
+  "series": {},
+  "serious": {},
+  "shirt": {
+    "category": ["tpr"]
+  },
+  "shoe||shoes": {},
+  "shop": {},
+  "shopping": {},
+  "shout": {
+    "category": ["tpr"]
+  },
+  "serve": {},
+  "service": {},
+  "set": {},
+  "seven": {},
+  "several": {},
+  "shadow": {},
+  "share": {},
+  "short": {},
+  "should": {},
+  "shoulder": {
+    "category": ["tpr"]
+  },
+  "show": {},
+  "side": {},
+  "sign": {},
+  "significant": {},
+  "similar": {},
+  "simple": {},
+  "simply": {},
+  "since": {},
+  "sing": {},
+  "single": {},
+  "sister": {},
+  "sit||sat": {},
+  "sit down||sat down": {},
+  "site": {},
+  "situation": {},
+  "six": {},
+  "size": {},
+  "skill": {},
+  "skin": {},
+  "sleep": {
+    "category": ["tpr"]
+  },
+  "slow": {},
+  "slowly": {
+    "category": ["tpr"]
+  },
+  "small": {},
+  "smart": {},
+  "soccer": {},
+  "socks": {
+    "category": ["tpr"]
+  },
+  "soda": {
+    "category": ["tpr"]
+  },
+  "soft": {
+    "category": ["tpr"]
+  },
+  "solution": {},
+  "smile": {
+    "category": ["tpr"]
+  },
+  "snow": {},
+  "social": {},
+  "society": {},
+  "some": {},
+  "somebody": {},
+  "someone": {},
+  "something": {},
+  "sometimes": {},
+  "somewhere": {},
+  "son": {},
+  "song": {},
+  "soon": {},
+  "sorry": {},
+  "sort": {},
+  "sound": {},
+  "sour": {},
+  "source": {},
+  "south": {},
+  "southern": {},
+  "space": {},
+  "speak": {},
+  "special": {},
+  "specific": {},
+  "speech": {},
+  "spend": {},
+  "sport": {},
+  "spring": {},
+  "staff": {},
+  "stage": {},
+  "stairs": {},
+  "stand||stands||stood": {},
+  "stand up||stands up||stood up": {
+    "category": ["tpr"]
+  },
+  "standard": {},
+  "star||stars": {},
+  "start||started||starts": {},
+  "state": {},
+  "statement": {},
+  "station": {},
+  "stay": {},
+  "step": {},
+  "still": {},
+  "stock": {},
+  "stop": {
+    "category": ["tpr"]
+  },
+  "store": {},
+  "story": {},
+  "strategy": {},
+  "street": {},
+  "strong": {
+    "category": ["tpr"]
+  },
+  "structure": {},
+  "student": {},
+  "study": {},
+  "stuff": {},
+  "style": {},
+  "subject": {},
+  "success": {},
+  "successful": {},
+  "suddenly": {},
+  "suffer": {},
+  "sugar": {},
+  "suggest": {},
+  "summer": {},
+  "super": {},
+  "support": {},
+  "sure": {},
+  "surface": {},
+  "surprise": {},
+  "system": {},
+  "should buy": {},
+  "table": {
+    "category": ["tpr"]
+  },
+  "taco": {},
+  "take": {
+    "category": ["tpr"]
+  },
+  "take off": {
+    "category": ["tpr"]
+  },
+  "talk": {},
+  "task": {},
+  "taste": {},
+  "tax": {},
+  "tea": {},
+  "teach": {},
+  "teacher": {},
+  "team": {},
+  "tear": {},
+  "technology": {},
+  "television": {},
+  "tell": {},
+  "ten": {},
+  "tend": {},
+  "terrible": {},
+  "test": {},
+  "than": {},
+  "thank": {},
+  "that||that's": {},
+  "the": {},
+  "their": {},
+  "them": {},
+  "themselves": {},
+  "then": {},
+  "theory": {},
+  "there": {},
+  "these": {},
+  "they": {},
+  "thing": {},
+  "think": {},
+  "third": {},
+  "this": {},
+  "those": {},
+  "though": {},
+  "thought": {},
+  "thousand": {},
+  "threat": {},
+  "three": {},
+  "three times": {
+    "category": ["tpr"]
+  },
+  "through": {},
+  "throughout": {},
+  "throw": {
+    "category": ["tpr"]
+  },
+  "ticket": {},
+  "tie": {},
+  "time": {},
+  "to": {},
+  "today": {},
+  "together": {},
+  "tomorrow": {},
+  "tonight": {},
+  "tongue": {
+    "category": ["tpr"]
+  },
+  "too": {},
+  "tooth||teeth": {
+    "category": ["tpr"]
+  },
+  "toothpaste": {},
+  "tool": {},
+  "top": {},
+  "total": {},
+  "touch": {
+    "category": ["tpr"]
+  },
+  "tough": {},
+  "toward": {},
+  "town": {},
+  "trade": {},
+  "traditional": {},
+  "traffic": {},
+  "train": {},
+  "training": {},
+  "travel": {},
+  "treat": {},
+  "treatment": {},
+  "tree": {},
+  "trip": {},
+  "tropical": {},
+  "trouble": {},
+  "truck": {},
+  "true": {},
+  "truth": {},
+  "try||tries||tried": {},
+  "turn": {},
+  "TV": {},
+  "twice||two times": {
+    "category": ["tpr"]
+  },
+  "twin": {},
+  "two": {},
+  "type": {},
+  "there was||there were||was there||were there": {},
+  "there is||there are||is there||are there": {},
+  "talk to||talked to||talks to": {},
+  "take them||takes them||took them": {},
+  "think he can||thinks he can||thought he could||": {},
+  "try to call||tries to call||tried to call": {},
+  "take care of||takes care of||took care of": {},
+  "ugly": {},
+  "umbrella": {
+    "id": 924
+  },
+  "uncle": {},
+  "under": {
+    "category": ["tpr"]
+  },
+  "understand": {},
+  "unemployed||unemployment": {},
+  "unit": {},
+  "until": {},
+  "up": {},
+  "upset": {
+    "id": 931
+  },
+  "us": {},
+  "use": {},
+  "usually": {},
+  "vacation": {
+    "id": 934
+  },
+  "vegetables": {},
+  "value": {},
+  "various": {},
+  "very": {},
+  "victim||victims": {},
+  "video||videos": {},
+  "view": {},
+  "violence": {},
+  "visit": {
+    "id": 941
+  },
+  "voice": {},
+  "volleyball": {},
+  "vote": {},
+  "wait||waits||waited": {},
+  "walk||walks||walked||walking": {
+    "category": ["tpr"]
+  },
+  "wall": {},
+  "wallet": {},
+  "want||wanted||wants": {},
+  "wash||washes||washed": {},
+  "war": {},
+  "watch||watches||watched||watching": {
+    "category": ["tpr"]
+  },
+  "we": {},
+  "wear||wore||wears||have worn||has worn": {},
+  "water": {
+    "category": ["tpr"]
+  },
+  "way": {},
+  "wealth": {},
+  "weapon": {},
+  "wear||wears||wore||have worn||has worn": {},
+  "weather": {},
+  "week||weeks": {},
+  "weight": {},
+  "well": {},
+  "west": {},
+  "western": {},
+  "what": {},
+  "whatever": {},
+  "when": {},
+  "where": {},
+  "whether": {},
+  "which": {},
+  "while": {},
+  "white": {
+    "category": ["tpr"]
+  },
+  "who": {},
+  "whole": {},
+  "whose": {},
+  "why": {},
+  "wide": {},
+  "wife": {},
+  "will": {},
+  "win": {},
+  "wind": {},
+  "window": {
+    "category": ["tpr"]
+  },
+  "wish": {},
+  "with": {},
+  "within": {},
+  "without": {},
+  "woman||women": {},
+  "wonder": {},
+  "word": {},
+  "work||works||worked": {},
+  "worker": {},
+  "world": {},
+  "worry||worries||worried": {},
+  "would": {},
+  "write||writes||wrote||has written||have written": {
+    "category": ["tpr"]
+  },
+  "writer||writers": {},
+  "wrong": {},
+  "to+be||am||is||are||was||were": {},
+  "want to have||wants to have||wanted to have": {},
+  "want to buy||wants to buy||wanted to buy": {},
+  "want to do something different||wants to do something different||wanted to do something different": {},
+  "what could he do||what could she do||what can you do||what can I do": {},
+  "want to be||wants to be||wanted to be": {},
+  "is going to be||was going to be||will be": {},
+  "what can I do": {},
+  "yard": {
+    "id": 994
+  },
+  "year||years": {},
+  "yes": {},
+  "yell": {
+    "category": ["tpr"]
+  },
+  "yellow": {
+    "category": ["tpr"]
+  },
+  "yet": {},
+  "young": {},
+  "yourself": {},
+  "you are||you're||you were": {},
+  "you want||you wanted": {},
+  "you go||you went": {},
+  "you say||you said": {},
+  "you give||you gave": {},
+  "you see||you saw": {},
+  "zoo": {
+    "id": 1000
+  }
+}
