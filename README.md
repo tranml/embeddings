@@ -96,3 +96,7 @@ Open Insomnia app (or Postman app, etc.)
 4/ Params tab [3]: `query`, `threshold`, `count`
 
 5/ Send / Ctrl+Enter
+
+# How to use the result for English Learning
+Build: https://chatgpt.com/c/6a913c8f-6ca8-83ec-8f8b-f1674b113342
+Test: https://claude.ai/chat/5f9b1f12-63fb-454b-a2b1-dd9508d90d4b
