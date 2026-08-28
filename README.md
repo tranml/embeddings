@@ -58,6 +58,7 @@ limit 5;
 ```
 
 # Wishlist
+1. [add an inx query to speed up the `documents` table's search](https://supabase.com/blog/openai-embeddings-postgres-vector?utm_source=youtube&utm_medium=social&utm_term=tips&utm_content=pG95GO0Kcxs#indexing)
 
 # How to use this app x Insomnia app
 ```
@@ -72,7 +73,9 @@ Open Insomnia app (or Postman app, etc.)
 2/ Url: `http://localhost:5173/new`
 
 3.1/ How to get the Body content above
-> copy object items in `./libs/1000.json` => https://obj2arr.vercel.app/ => the body content => copy the body content to the Body tab > JSON of Insomnia app
+> copy object items in `./libs/1000.json` => https://obj2arr.vercel.app/ => the body content => temp.json* => copy the body content to the Body tab > JSON of Insomnia app
+
+* the `./libs/temp.json`: is used after you get the body content from obj2arr app. Use it to edit the content before copy it to the Body tab > JSON of Insomnia app
 
 3.2/ Body tab (example):
 ```
@@ -100,3 +103,10 @@ Open Insomnia app (or Postman app, etc.)
 # How to use the result for English Learning
 Build: https://chatgpt.com/c/6a913c8f-6ca8-83ec-8f8b-f1674b113342
 Test: https://claude.ai/chat/5f9b1f12-63fb-454b-a2b1-dd9508d90d4b
+
+```json
+{
+  "target": <string>,
+  "selected_vocab": {"id": <number>, "phrase": <string>}[]
+}
+```
