@@ -5,9 +5,17 @@
   "an": {},
   "able": {},
   "about": {},
+  "about to": {
+    "examples": [
+      "I was about to call you when you text me."
+    ],
+    "definition": "an action will happen very soon in the immediate future, typically within the next few minutes or moments."
+  },
   "accidentally": {},
   "above": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "absolute": {},
   "abstract": {},
@@ -59,25 +67,40 @@
   "apple": {},
   "area": {},
   "arm": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "around": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "art": {},
   "article": {},
   "artist": {},
   "as": {},
   "as a result": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "as soon as": {
-    "category": ["sentence building block", "glue"],
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
     "examples": [
       "As soon as George arrived in Switzerland, he realized there was a problem."
     ]
   },
-  "ask||asks||asked": {},
+  "ask||asks||asked": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
+  },
   "asleep": {},
   "assistant": {},
   "assume": {},
@@ -98,7 +121,9 @@
   "bad": {},
   "bag": {},
   "ball": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "back": {},
   "banana": {},
@@ -111,10 +136,20 @@
   "bear": {},
   "beautiful": {},
   "because": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
-  "become": {
-    "id": 70
+  "become||became||becoming": {
+    "id": 70,
+    "category": [
+      "sentence building block",
+      "brick"
+    ],
+    "examples": [
+      "George became a psychologist after years of study."
+    ]
   },
   "bed": {},
   "bedroom": {},
@@ -123,7 +158,9 @@
   "begin": {},
   "behavior": {},
   "behind": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "believe": {},
   "benefit": {},
@@ -140,22 +177,30 @@
   "birthday": {},
   "bit": {},
   "black": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "block": {
     "id": 90
   },
   "blood": {},
   "blouse": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "blue": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "board": {},
   "body": {},
   "book": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "bookstore": {},
   "boring": {},
@@ -166,12 +211,16 @@
   "boy": {},
   "brain": {},
   "break||broke||breaks||have broken||has broken||broken": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "bring": {},
   "brother": {},
   "brown": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "burrito": {},
   "budget": {},
@@ -181,15 +230,23 @@
   "busy": {},
   "business": {},
   "but": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "button": {},
   "buy||bought||buys": {},
   "buyer": {},
   "by": {},
   "by the time": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["By the time George realized his mistake, it was too late."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "By the time George realized his mistake, it was too late."
+    ]
   },
   "before he made a decision": {},
   "before making a decision": {},
@@ -216,13 +273,17 @@
   "catch": {},
   "cause": {},
   "ceiling": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "center": {},
   "century": {},
   "certain": {},
   "chair": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "challenge": {},
   "chance": {},
@@ -240,7 +301,9 @@
   "city": {},
   "claim": {},
   "clap": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "class": {},
   "classical": {},
@@ -248,10 +311,14 @@
   "clear": {},
   "clearly": {},
   "close": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "clothes||clothing": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "cloud": {},
   "coach": {},
@@ -289,22 +356,30 @@
   "could": {},
   "country": {},
   "count": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "couple": {},
   "course": {},
   "court": {},
   "cover": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "crazy": {
-    "category": ["s2"]
+    "category": [
+      "s2"
+    ]
   },
   "cream": {},
   "create": {},
   "crime": {},
   "cry||cries||cried": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "cultural": {},
   "culture": {},
@@ -345,15 +420,29 @@
   "decade": {
     "id": 200
   },
-  "decide||decided||decides": {},
+  "decide||decided||decides": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
+  },
   "don't know what to do||didn't know what to do||doesn't know what to do": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "decide to take a trip||decided to take a trip||decides to take a trip": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "don't have enough money||didn't have enough money||doesn't have enough money": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "decision": {},
   "deep": {},
@@ -362,8 +451,13 @@
   "describe": {},
   "design": {},
   "despite": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["Despite his talent, George remained broke."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "Despite his talent, George remained broke."
+    ]
   },
   "detail": {},
   "determine": {},
@@ -388,21 +482,30 @@
   "dog": {},
   "dollar": {},
   "door": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "down": {},
   "downtown": {},
   "duck": {},
   "due to": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["George moved due to a lack of demand for his skills."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "George moved due to a lack of demand for his skills."
+    ]
   },
   "draw": {
     "id": 230
   },
   "dream": {},
   "drink": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "drive": {},
   "drop": {},
@@ -410,13 +513,18 @@
   "during": {},
   "dry": {},
   "do you know if": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "each": {
     "id": 238
   },
   "ear": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "early": {},
   "east": {},
@@ -424,7 +532,9 @@
     "id": 241
   },
   "eat||ate||have eaten||has eaten||eats": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "economic": {},
   "economy": {},
@@ -444,8 +554,13 @@
   "employer": {},
   "end": {},
   "end up||ended up||ends up": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["George ended up broke in Switzerland."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "George ended up broke in Switzerland."
+    ]
   },
   "energy": {},
   "enjoy": {},
@@ -460,13 +575,21 @@
   "establish": {},
   "even": {},
   "even though": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["Even though George was talented, he couldn't make money."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "Even though George was talented, he couldn't make money."
+    ]
   },
   "evening": {},
   "event": {},
   "eventually": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "ever": {},
   "every": {},
@@ -474,7 +597,9 @@
     "id": 271
   },
   "everyone": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "everything": {},
   "exotic": {},
@@ -494,10 +619,14 @@
   "extra": {},
   "extraordinary": {},
   "eye": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "face": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "fact": {},
   "factor": {},
@@ -509,13 +638,18 @@
     "id": 291
   },
   "fast": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "father": {},
   "fear": {},
   "favorite": {},
   "feel": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "feeling": {},
   "few": {},
@@ -531,7 +665,15 @@
   "final": {},
   "finally": {},
   "financial": {},
-  "find||found||finds": {},
+  "find||found||finds": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ],
+    "examples": [
+      "George couldn't find any patients in Switzerland."
+    ]
+  },
   "fine": {},
   "finger": {},
   "finish": {},
@@ -544,7 +686,9 @@
   "five||5": {},
   "flight": {},
   "floor": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "flower": {},
   "fly": {},
@@ -552,7 +696,9 @@
   "follow": {},
   "food": {},
   "foot": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "football": {},
   "for": {},
@@ -589,20 +735,31 @@
   "general": {},
   "generation": {},
   "get||gets||got||have gotten||has gotten": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "get up||gets up||got up": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "gift": {},
   "girl": {},
   "give||gave||gives||have given||has given": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "glad": {},
   "glass": {},
   "go||went||goes||have gone||has gone": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "goal": {},
   "good": {},
@@ -613,7 +770,9 @@
   "grandparents": {},
   "great": {},
   "green": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "ground": {},
   "group": {},
@@ -631,23 +790,41 @@
   "get it||got it||gets it": {},
   "get dirty||got dirty||gets dirty": {},
   "hair": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "half": {},
   "hamburger": {},
   "hammer": {},
   "hand": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "hang": {},
-  "happen||happens||happened": {},
+  "happen||happens||happened": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ],
+    "examples": [
+      "Something bad happened to George in Switzerland."
+    ]
+  },
   "happy": {},
   "hard": {},
   "have||had||has": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "have to||has to||had to": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "he": {},
   "him": {},
@@ -655,7 +832,9 @@
   "her": {},
   "hello": {},
   "head": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "health": {},
   "hear": {},
@@ -663,7 +842,10 @@
   "heat": {},
   "heavy": {},
   "help": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "here": {},
   "herself": {},
@@ -674,7 +856,7 @@
   "hold": {},
   "hole": {},
   "holiday": {},
-  "home": {},
+  "home||homeless": {},
   "hope": {},
   "horse": {},
   "hospital": {},
@@ -682,7 +864,10 @@
   "hotel": {},
   "how": {},
   "however": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "huge": {},
   "human": {},
@@ -690,7 +875,9 @@
   "hungry": {},
   "hour": {},
   "house": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "husband": {},
   "her name is||her name was": {},
@@ -713,7 +900,10 @@
   "improve": {},
   "in": {},
   "in order to": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "include": {},
   "incredible": {},
@@ -728,7 +918,10 @@
   "inside": {},
   "instead": {},
   "instead of": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "intelligence": {},
   "interest": {},
@@ -747,25 +940,45 @@
   "its": {},
   "itself": {},
   "in front of": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "I am||I'm||I was": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "I want||I wanted": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "I go||I went": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "I say||I said": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "I give||I gave": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "I see||I saw": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "it cost||it costs": {},
   "jacuzzi": {},
@@ -775,13 +988,18 @@
   "joke": {},
   "juice": {},
   "jump": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "just": {
     "id": 442
   },
   "just like": {
-    "category": ["sentence building block", "glue"],
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
     "examples": [
       "Switzerland was just like Kangaroo Island - no demand for psychologists."
     ]
@@ -795,8 +1013,11 @@
   "kind": {},
   "kitchen": {},
   "knock||knocks||knocked": {},
-  "know||knew||knows": {
-    "category": ["sentence building block", "brick"]
+  "know||knew||knows||known": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "knowledge": {},
   "lamp": {
@@ -809,7 +1030,9 @@
   "late": {},
   "later": {},
   "laugh": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "law": {},
   "lawyer": {},
@@ -822,16 +1045,29 @@
   "learn": {},
   "least": {},
   "leave||left||leaves": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "left": {},
   "leg": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "legal": {},
   "less": {},
   "lesson": {},
-  "let||let's": {},
+  "let||let's": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ],
+    "examples": [
+      "George didn't let his problem stop him."
+    ]
+  },
   "letter": {},
   "library": {},
   "level": {},
@@ -846,16 +1082,23 @@
     "id": 481
   },
   "listen||listen to": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "little": {},
   "live||lived||lives||living": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "local": {},
   "long": {},
   "look||looked||looks||look at": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "lose": {},
   "loss": {},
@@ -866,14 +1109,18 @@
   },
   "low": {},
   "lower": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "like to go shopping||liked to go shopping||likes to go shopping": {},
   "machine": {
     "id": 493
   },
   "magazine": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "magic": {},
   "main": {},
@@ -882,12 +1129,17 @@
   "majority": {},
   "make||makes||made": {
     "id": 500,
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "mall": {},
   "man||men": {
     "id": 501,
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "manage": {},
   "management": {},
@@ -921,7 +1173,9 @@
   "middle": {},
   "might": {},
   "milk": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "military": {},
   "million": {},
@@ -946,10 +1200,14 @@
   },
   "mother": {},
   "mouth": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "move": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "movement": {},
   "movie": {},
@@ -977,7 +1235,10 @@
     "id": 561
   },
   "need": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "network": {},
   "never": {},
@@ -991,8 +1252,13 @@
     "id": 571
   },
   "no matter what": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["No matter what, George kept trying to find work."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "No matter what, George kept trying to find work."
+    ]
   },
   "nobody": {},
   "none": {},
@@ -1001,12 +1267,19 @@
   "normally": {},
   "not": {},
   "not only...but also": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["George was not only talented but also hardworking."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "George was not only talented but also hardworking."
+    ]
   },
   "north": {},
   "nose": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "note": {},
   "nothing": {},
@@ -1030,26 +1303,37 @@
   "oil": {},
   "old": {},
   "on||on top of": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "on the other hand": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "once||one time": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "one": {},
   "only": {},
   "onto": {},
   "open": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "opportunity": {},
   "opinion": {},
   "option": {},
   "or": {},
   "orange": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "order": {},
   "organization": {
@@ -1061,7 +1345,9 @@
   "out": {},
   "outside": {},
   "over": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "owl": {},
   "own": {},
@@ -1089,7 +1375,9 @@
   "pattern": {},
   "pay||paid||pays||paying": {},
   "pencil": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "penguin": {},
   "perfect": {},
@@ -1109,7 +1397,9 @@
   "pick": {},
   "picture": {},
   "pink": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "pizza": {},
   "piece": {},
@@ -1122,7 +1412,9 @@
   "please": {},
   "pleasure": {},
   "point||point to||point at": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "pond": {},
   "police": {},
@@ -1168,7 +1460,9 @@
   "public": {},
   "pull": {},
   "purple": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "purpose": {},
   "push": {
@@ -1176,7 +1470,9 @@
   },
   "put": {},
   "put on": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "put it||puts it": {},
   "quality": {
@@ -1184,7 +1480,9 @@
   },
   "question": {},
   "quickly": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "quiet": {},
   "quite": {},
@@ -1194,14 +1492,21 @@
   },
   "radio": {},
   "raise": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "rather": {
     "id": 691
   },
   "rather than": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["George chose to leave rather than stay broke forever."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "George chose to leave rather than stay broke forever."
+    ]
   },
   "reach": {},
   "read||reads": {},
@@ -1219,7 +1524,9 @@
   "recognize": {},
   "record": {},
   "red": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "reduce": {},
   "reflect": {},
@@ -1271,9 +1578,16 @@
   },
   "same": {},
   "save": {},
-  "say||said||says": {},
+  "say||said||says": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
+  },
   "scream": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "scene": {},
   "school": {},
@@ -1297,13 +1611,17 @@
   "series": {},
   "serious": {},
   "shirt": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "shoe||shoes": {},
   "shop": {},
   "shopping": {},
   "shout": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "serve": {},
   "service": {},
@@ -1315,7 +1633,9 @@
   "short": {},
   "should": {},
   "shoulder": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "show": {},
   "side": {},
@@ -1325,7 +1645,10 @@
   "simple": {},
   "simply": {},
   "since": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "sing": {},
   "single": {},
@@ -1339,34 +1662,54 @@
   "skill": {},
   "skin": {},
   "sleep": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "slow": {},
   "slowly": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "small": {},
   "smart": {},
   "so": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["George was broke, so he decided to move."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "George was broke, so he decided to move."
+    ]
   },
   "so that": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "soccer": {},
   "socks": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "soda": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "soft": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "solution": {},
   "smile": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "snow": {},
   "social": {},
@@ -1400,29 +1743,51 @@
   "stairs": {},
   "stand||stands||stood": {},
   "stand up||stands up||stood up": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "standard": {},
   "star||stars": {},
-  "start||started||starts": {},
+  "start||started||starts": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ],
+    "examples": [
+      "George started to worry about money."
+    ]
+  },
   "state": {},
   "statement": {},
   "station": {},
   "stay||stayed||stays||staying": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "step": {},
   "still": {},
   "stock": {},
-  "stop": {
-    "category": ["tpr"]
+  "stop||stopped||stopping": {
+    "category": [
+      "tpr",
+      "sentence building block",
+      "brick"
+    ],
+    "examples": [
+      "George stopped working on Kangaroo Island."
+    ]
   },
   "store": {},
   "story": {},
   "strategy": {},
   "street": {},
   "strong": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "structure": {},
   "student": {},
@@ -1445,14 +1810,20 @@
   "system": {},
   "should buy": {},
   "table": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "taco": {},
   "take": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "take off": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "talk": {},
   "task": {},
@@ -1465,7 +1836,12 @@
   "tear": {},
   "technology": {},
   "television": {},
-  "tell": {},
+  "tell||told||tells||telling": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
+  },
   "ten": {},
   "tend": {},
   "terrible": {},
@@ -1474,11 +1850,17 @@
   "thank": {},
   "that||that's": {},
   "that's why": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "the": {},
   "the more...the more": {
-    "category": ["sentence building block", "glue"],
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
     "examples": [
       "The more he worked, the more he realized nobody needed him there."
     ]
@@ -1490,13 +1872,19 @@
   "theory": {},
   "there": {},
   "therefore": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "these": {},
   "they": {},
   "thing": {},
   "think": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "third": {},
   "this": {},
@@ -1507,36 +1895,49 @@
   "threat": {},
   "three": {},
   "three times": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "through": {},
   "throughout": {},
   "throw": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "ticket": {},
   "tie": {},
   "time": {},
   "to": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "today": {},
   "together": {},
   "tomorrow": {},
   "tonight": {},
   "tongue": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "too": {},
   "tooth||teeth": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "toothpaste": {},
   "tool": {},
   "top": {},
   "total": {},
   "touch": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "tough": {},
   "toward": {},
@@ -1557,36 +1958,62 @@
   "true": {},
   "truth": {},
   "try||tries||tried": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "turn": {},
   "TV": {},
   "twice||two times": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "twin": {},
   "two": {},
   "type": {},
   "there was||there were||was there||were there": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "there is||there are||is there||are there": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "talk to||talked to||talks to": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "take them||takes them||took them": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "think he can||thinks he can||thought he could": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "try to call||tries to call||tried to call": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "take care of||takes care of||took care of": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "ugly": {},
   "umbrella": {
@@ -1594,13 +2021,18 @@
   },
   "uncle": {},
   "under": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "understand": {},
   "unemployed||unemployment": {},
   "unit": {},
   "until": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "up": {},
   "upset": {
@@ -1609,7 +2041,10 @@
   "us": {},
   "use": {},
   "used to": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "usually": {},
   "vacation": {
@@ -1631,22 +2066,31 @@
   "vote": {},
   "wait||waits||waited": {},
   "walk||walks||walked||walking": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "wall": {},
   "wallet": {},
   "want||wanted||wants": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "wash||washes||washed": {},
   "war": {},
   "watch||watches||watched||watching": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "we": {},
   "wear||wore||wears||have worn||has worn": {},
   "water": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "way": {},
   "wealth": {},
@@ -1665,14 +2109,24 @@
   "whether": {},
   "which": {},
   "which means": {
-    "category": ["sentence building block", "glue"]
+    "category": [
+      "sentence building block",
+      "glue"
+    ]
   },
   "while": {
-    "category": ["sentence building block", "glue"],
-    "examples": ["While George was in Switzerland, he barely made any money."]
+    "category": [
+      "sentence building block",
+      "glue"
+    ],
+    "examples": [
+      "While George was in Switzerland, he barely made any money."
+    ]
   },
   "white": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "who": {},
   "whole": {},
@@ -1684,7 +2138,9 @@
   "win": {},
   "wind": {},
   "window": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "wish": {},
   "with": {},
@@ -1693,39 +2149,65 @@
   "woman||women": {},
   "wonder": {},
   "word": {},
-  "work||works||worked": {
-    "category": ["sentence building block", "brick"]
+  "work||works||worked||work as a||work as an||works as a||works as an||worked as a||worked as an": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "worker": {},
   "world": {},
   "worry||worries||worried": {},
   "would": {},
   "write||writes||wrote||has written||have written": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "writer||writers": {},
   "wrong": {},
   "to+be||am||is||are||was||were": {},
   "want to have||wants to have||wanted to have": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "want to buy||wants to buy||wanted to buy": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "want to do something different||wants to do something different||wanted to do something different": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
-  "what could he do||what could she do||what can you do||what can I do": {
-    "category": ["sentence building block", "brick"]
+  "what could he do||what could she do||what can you do": {
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "want to be||wants to be||wanted to be": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "is going to be||was going to be||will be": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "what can I do": {
-    "category": ["sentence building block", "brick"]
+    "category": [
+      "sentence building block",
+      "brick"
+    ]
   },
   "yard": {
     "id": 994
@@ -1733,10 +2215,14 @@
   "year||years": {},
   "yes": {},
   "yell": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "yellow": {
-    "category": ["tpr"]
+    "category": [
+      "tpr"
+    ]
   },
   "yet": {},
   "young": {},
