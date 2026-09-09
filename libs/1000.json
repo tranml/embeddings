@@ -2,6 +2,7 @@
   "a": {
     "id": 1
   },
+  "a lot of": {},
   "an": {},
   "able": {},
   "about": {},
@@ -30,7 +31,8 @@
     "category": ["glue", "sentence building block"]
   },
   "afterwards": {
-    "category": [
+    "category": ["sentence building block", "glue"],
+    "examples": [
       "We can first relax and have some coffee. Afterwards, we’ll go back to work."
     ]
   },
@@ -57,9 +59,11 @@
   "among": {},
   "amount": {},
   "amuse": {},
-  "angry": {},
+  "angry": {
+    "category": ["S3", "W3"]
+  },
   "and": {},
-  "animal": {},
+  "animal||animals||animal's": {},
   "another": {},
   "answer": {},
   "any": {},
@@ -69,6 +73,9 @@
   "apartment": {},
   "appear": {},
   "apple": {},
+  "apply": {
+    "category": ["S1", "W1"]
+  },
   "area": {},
   "arm": {
     "category": ["tpr"]
@@ -116,6 +123,7 @@
   "assistant": {},
   "assume": {},
   "at": {},
+  "at all": {},
   "attack": {},
   "attention": {},
   "audience": {},
@@ -141,6 +149,7 @@
   "basket": {},
   "basketball": {},
   "bathroom": {},
+  "be||being": {},
   "beach": {},
   "bear": {},
   "beautiful": {},
@@ -206,7 +215,7 @@
   "both": {},
   "box": {},
   "boy": {},
-  "brain": {},
+  "brain||brains||brain's": {},
   "break||broke||breaks||have broken||has broken||broken": {
     "category": ["tpr"]
   },
@@ -289,6 +298,9 @@
   "clean": {},
   "clear": {},
   "clearly": {},
+  "client||clients": {
+    "category": ["W1", "S2"]
+  },
   "close": {
     "category": ["tpr"]
   },
@@ -307,7 +319,7 @@
   "commercial": {},
   "common": {},
   "community": {},
-  "company": {
+  "company||companies": {
     "id": 163
   },
   "compare": {},
@@ -315,6 +327,12 @@
     "phonetic": "kom-puh-TIH-shun"
   },
   "complain": {},
+  "complete": {
+    "category": ["S2", "W1"]
+  },
+  "completely": {
+    "category": ["S1", "W2"]
+  },
   "computer": {},
   "concern": {},
   "concert": {},
@@ -328,7 +346,7 @@
   "copy": {},
   "correct": {},
   "cost": {},
-  "could": {},
+  "could||couldn't": {},
   "country": {},
   "count": {
     "category": ["tpr"]
@@ -427,7 +445,7 @@
   "disease": {},
   "disappointed": {},
   "dizzy": {},
-  "do||does||did||have done|| has done||done": {},
+  "do||don't||does||doesn't||did||didn't||have done||haven't done||have not done||has done||hasn't done||has not done||done": {},
   "doctor": {},
   "dog": {},
   "dollar": {},
@@ -437,6 +455,12 @@
   "down": {},
   "downtown": {},
   "duck": {},
+  "dumb": {
+    "category": ["S3"]
+  },
+  "due": {
+    "category": ["S1", "W1"]
+  },
   "due to": {
     "category": ["sentence building block", "glue"],
     "examples": ["George moved due to a lack of demand for his skills."]
@@ -521,6 +545,9 @@
     "category": ["tpr"]
   },
   "everything": {},
+  "except": {
+    "category": ["S2", "W2"]
+  },
   "exotic": {},
   "evidence": {},
   "exactly": {},
@@ -557,6 +584,9 @@
   },
   "father": {},
   "fear": {},
+  "feature||features": {
+    "category": ["S2", "W1"]
+  },
   "favorite": {},
   "feel": {
     "category": ["sentence building block", "brick"]
@@ -588,7 +618,7 @@
   "firework": {},
   "first": {},
   "fish": {},
-  "five||5": {},
+  "five": {},
   "flight": {},
   "floor": {
     "category": ["tpr"]
@@ -618,6 +648,9 @@
   "forward": {},
   "four": {},
   "free": {},
+  "fresh": {
+    "category": ["S2", "W2"]
+  },
   "friend": {},
   "fries": {},
   "frog": {},
@@ -645,7 +678,7 @@
     "category": ["tpr"]
   },
   "gift": {},
-  "girl||girls": {},
+  "girl||girls||girl's": {},
   "give||gave||gives||have given||has given": {
     "category": ["sentence building block", "brick"]
   },
@@ -658,16 +691,19 @@
   "good": {},
   "goodbye": {},
   "goverment": {},
-  "gradfather": {},
-  "grandmother": {},
+  "grandfather||grandfathers||grandpa||grandfather's||grandpa's": {},
+  "grandmother||grandmothers||grandma||grandmother's||grandma's": {},
   "grandparents": {},
+  "grass": {
+    "category": ["S2", "W2"]
+  },
   "great": {},
   "green": {
     "category": ["tpr"]
   },
   "ground": {},
   "group": {},
-  "grow": {
+  "grow||growing||grows||grew": {
     "id": 361
   },
   "growth": {},
@@ -675,7 +711,7 @@
   "guess": {},
   "guest": {},
   "gun": {},
-  "guy": {},
+  "guy||guys||guy's": {},
   "go to||went to||goes to": {},
   "get there||got there||gets there": {},
   "get it||got it||gets it": {},
@@ -696,7 +732,10 @@
   },
   "happy": {},
   "hard": {},
-  "have||had||has": {
+  "hate||hates||hated||hating": {
+    "category": ["S1", "W3"]
+  },
+  "have||had||has||haven't||I've": {
     "category": ["sentence building block", "brick"]
   },
   "have to||has to||had to": {
@@ -715,7 +754,7 @@
   "heart": {},
   "heat": {},
   "heavy": {},
-  "help": {
+  "help||helps||helped||helping": {
     "category": ["sentence building block", "brick"]
   },
   "here": {},
@@ -734,6 +773,7 @@
   "hot": {},
   "hotel": {},
   "how": {},
+  "how come": {},
   "however": {
     "category": ["sentence building block", "glue"]
   },
@@ -765,6 +805,7 @@
   "impressed": {},
   "improve": {},
   "in": {},
+  "in fact": {},
   "in order to": {
     "category": ["sentence building block", "glue"]
   },
@@ -784,6 +825,7 @@
     "category": ["sentence building block", "glue"]
   },
   "intelligence": {},
+  "intelligent": {},
   "interest": {},
   "interesting": {},
   "international": {},
@@ -794,7 +836,7 @@
   },
   "involve": {},
   "issue": {},
-  "island||islands": {},
+  "island||islands||island's": {},
   "item": {},
   "it||it's": {},
   "its": {},
@@ -845,7 +887,7 @@
   "key": {},
   "kid": {},
   "kill": {},
-  "kind": {},
+  "kind||kinds": {},
   "kitchen": {},
   "knock||knocks||knocked": {},
   "know||knew||knows||known": {
@@ -856,7 +898,7 @@
     "id": 451
   },
   "land": {},
-  "language": {},
+  "language||languages": {},
   "large": {},
   "last": {},
   "last but not least": {
@@ -925,8 +967,9 @@
   "lose": {},
   "loss": {},
   "lot||lots": {},
+  "lots of": {},
   "lottery": {},
-  "love": {
+  "love||loves||loved||have loved||haven't loved||have...loved||has loved||hasn't loved||has...loved||had loved": {
     "id": 491
   },
   "low": {},
@@ -945,7 +988,7 @@
   "maintain": {},
   "major": {},
   "majority": {},
-  "make||makes||made": {
+  "make||makes||made||making||made": {
     "id": 500,
     "category": ["sentence building block", "brick"]
   },
@@ -1019,6 +1062,9 @@
     "id": 541
   },
   "mother": {},
+  "mountain": {
+    "category": ["S3", "W3"]
+  },
   "mouth": {
     "category": ["tpr"]
   },
@@ -1034,6 +1080,7 @@
   "must": {
     "id": 551
   },
+  "my": {},
   "myself": {},
   "make a decision||made a decision||makes a decision": {},
   "makes him happy||makes her happy||made him happy||made her happy": {},
@@ -1133,7 +1180,7 @@
     "category": ["tpr"]
   },
   "order": {},
-  "organization": {
+  "organization||organizations": {
     "id": 601
   },
   "other": {},
@@ -1174,6 +1221,7 @@
   },
   "penguin": {},
   "perfect": {},
+  "perfectly": {},
   "peace": {},
   "people": {},
   "per": {},
@@ -1202,7 +1250,8 @@
   "player": {},
   "please": {},
   "pleasure": {},
-  "point||point to||point at": {
+  "plenty of": {},
+  "point||points||point to||point at": {
     "category": ["tpr"]
   },
   "pond": {},
@@ -1330,6 +1379,9 @@
   "rich": {},
   "right": {},
   "ride": {},
+  "ridiculous": {
+    "category": ["S2"]
+  },
   "rise": {},
   "risk": {},
   "road": {},
@@ -1369,7 +1421,7 @@
   "second": {},
   "section": {},
   "security": {},
-  "see||saw||sees||have seen||has seen": {},
+  "see||saw||sees||seen": {},
   "seek": {},
   "seem": {},
   "sell||sold||sells||have sold||has sold": {},
@@ -1505,7 +1557,7 @@
     "examples": ["George stopped working on Kangaroo Island."]
   },
   "store": {},
-  "story": {},
+  "story||stories": {},
   "strategy": {},
   "street": {},
   "strong": {
@@ -1515,6 +1567,9 @@
   "student": {},
   "study": {},
   "stuff": {},
+  "stupid": {
+    "category": ["S1", "W3"]
+  },
   "style": {},
   "subject": {},
   "success": {},
@@ -1578,6 +1633,12 @@
       "The more he worked, the more he realized nobody needed him there."
     ]
   },
+  "the more...the less": {
+    "category": ["sentence building block", "glue"],
+    "examples": [
+      "The more we know about the position of a particle in physical space, the less we know about its momentum, and vice versa."
+    ]
+  },
   "their": {},
   "them": {},
   "themselves": {},
@@ -1592,8 +1653,8 @@
   },
   "these": {},
   "they": {},
-  "thing": {},
-  "think": {
+  "thing||things": {},
+  "think||thinking||thinks||thought": {
     "category": ["sentence building block", "brick"]
   },
   "third": {},
@@ -1697,6 +1758,9 @@
   "understand": {},
   "unemployed||unemployment": {},
   "unit": {},
+  "university||universities": {
+    "category": ["S2", "W1"]
+  },
   "until": {
     "category": ["sentence building block", "glue"],
     "examples": [
@@ -1708,7 +1772,7 @@
     "id": 931
   },
   "us": {},
-  "use": {},
+  "use||uses||used||using": {},
   "used to": {
     "category": ["sentence building block", "glue"]
   },
@@ -1787,7 +1851,7 @@
   "why": {},
   "wide": {},
   "wife": {},
-  "will": {},
+  "will||will not||won't": {},
   "win": {},
   "wind": {},
   "window": {
@@ -1800,19 +1864,19 @@
   "woman||women": {},
   "wonder": {},
   "word": {},
-  "work||works||worked||work as a||work as an||works as a||works as an||worked as a||worked as an": {
+  "work||works||worked||working||work as a||work as an||works as a||works as an||worked as a||worked as an": {
     "category": ["sentence building block", "brick"]
   },
   "worker": {},
   "world": {},
   "worry||worries||worried": {},
-  "would": {},
+  "would||wouldn't": {},
   "write||writes||wrote||has written||have written": {
     "category": ["tpr"]
   },
   "writer||writers": {},
   "wrong": {},
-  "to+be||am||is||are||was||were": {},
+  "to+be||am||is||isn't||are||aren't||was||wasn't||were||weren't||have been||haven't been||have...been||haven't...been||has been||hasn't been||has...been||hasn't...been": {},
   "want to have||wants to have||wanted to have": {
     "category": ["sentence building block", "brick"]
   },
@@ -1846,7 +1910,9 @@
     "category": ["tpr"]
   },
   "yet": {},
+  "you": {},
   "young": {},
+  "your": {},
   "yourself": {},
   "you are||you're||you were": {},
   "you want||you wanted": {},
